@@ -1,6 +1,6 @@
 ---
 name: redblue-test
-description: Adversarial unit-test writing loop using a Red Team (bug hunter) and Blue Team (test writer). Red Team attacks the code based on its *intent* — not its implementation — to surface bugs, edge cases, and exploits. Blue Team converts each finding into a failing test that confirms the bug. A failing test is the goal: it proves the bug exists. Use when user wants thorough unit tests, wants to find bugs via testing, mentions "red team", "blue team", "adversarial testing", "intent-based tests", or wants tests that catch real bugs.
+description: 'Adversarial unit-test writing loop using a Red Team (bug hunter) and Blue Team (test writer). Red Team attacks the code based on its *intent* — not its implementation — to surface bugs, edge cases, and exploits. Blue Team converts each finding into a failing test that confirms the bug. A failing test is the goal: it proves the bug exists. Use when user wants thorough unit tests, wants to find bugs via testing, mentions "red team", "blue team", "adversarial testing", "intent-based tests", or wants tests that catch real bugs.'
 ---
 
 # Red/Blue Test
