@@ -20,7 +20,7 @@
   "interface": {
     "displayName": "AI Codegen Skills",
     "shortDescription": "Reusable engineering skills for Codex and Claude Code",
-    "longDescription": "TDD, debugging, triage, architecture, and productivity skills for coding agents.",
+    "longDescription": "TDD, debugging, architecture, and productivity skills for coding agents.",
     "developerName": "Nightshade14",
     "category": "Productivity",
     "capabilities": [

@@ -43,8 +43,6 @@ cd ai-codegen-skills
 ./scripts/link-skills.sh
 ```
 
-Then run `/setup-skills` once per repo you want to use the engineering skills in.
-
 ## Why These Skills Exist
 
 These skills exist to fix common failure modes with Claude Code, Codex, and other coding agents.
@@ -61,8 +59,7 @@ This is just the same in the AI age. There is a communication gap between you an
 
 **The Fix** is to use:
 
-- [`/grill-me`](./skills/productivity/grill-me/SKILL.md) — for non-code uses
-- [`/grill-with-docs`](./skills/engineering/grill-with-docs/SKILL.md) — same as `/grill-me`, but also sharpens your domain language and updates ADRs
+- [`/grill-with-docs`](./skills/engineering/grill-with-docs/SKILL.md) — sharpens your domain language and updates ADRs
 
 These help you align with the agent before you get started, and think deeply about the change you're making. Use them _every_ time you want to make a change.
 
@@ -125,7 +122,6 @@ For debugging, the [`/diagnose`](./skills/engineering/diagnose/SKILL.md) skill w
 
 **The Fix** is caring about the design of the code:
 
-- [`/to-prd`](./skills/engineering/to-prd/SKILL.md) quizzes you about which modules you're touching before creating a PRD
 - [`/zoom-out`](./skills/engineering/zoom-out/SKILL.md) tells the agent to explain code in the context of the whole system
 - [`/improve-codebase-architecture`](./skills/engineering/improve-codebase-architecture/SKILL.md) helps rescue a codebase that has become a ball of mud — run it once every few days
 
@@ -143,11 +139,7 @@ Skills for daily code work.
 - **[grill-with-docs](./skills/engineering/grill-with-docs/SKILL.md)** — Grilling session that challenges your plan against the existing domain model, sharpens terminology, and updates `CONTEXT.local.md` and ADRs inline.
 - **[improve-codebase-architecture](./skills/engineering/improve-codebase-architecture/SKILL.md)** — Find deepening opportunities in a codebase, informed by the domain language in `CONTEXT.local.md` and the decisions in `docs/adr/`.
 - **[redblue-test](./skills/engineering/redblue-test/SKILL.md)** — Adversarial unit-test loop: Red Team hunts bugs from code intent, Blue Team writes failing tests that confirm them.
-- **[setup-skills](./skills/engineering/setup-skills/SKILL.md)** — Scaffold the per-repo config (issue tracker, triage label vocabulary, domain doc layout) that the other engineering skills consume. Run once per repo before using `to-issues`, `to-prd`, `triage`, `diagnose`, `tdd`, `improve-codebase-architecture`, or `zoom-out`.
 - **[tdd](./skills/engineering/tdd/SKILL.md)** — Test-driven development with a red-green-refactor loop. Builds features or fixes bugs one vertical slice at a time.
-- **[to-issues](./skills/engineering/to-issues/SKILL.md)** — Break any plan, spec, or PRD into independently-grabbable GitHub issues using vertical slices.
-- **[to-prd](./skills/engineering/to-prd/SKILL.md)** — Turn the current conversation context into a PRD and submit it as a GitHub issue. No interview — just synthesizes what you've already discussed.
-- **[triage](./skills/engineering/triage/SKILL.md)** — Triage issues through a state machine of triage roles.
 - **[zoom-out](./skills/engineering/zoom-out/SKILL.md)** — Tell the agent to zoom out and give broader context or a higher-level perspective on an unfamiliar section of code.
 
 ### Productivity
@@ -155,5 +147,4 @@ Skills for daily code work.
 General workflow tools, not code-specific.
 
 - **[caveman](./skills/productivity/caveman/SKILL.md)** — Ultra-compressed communication mode. Cuts token usage ~75% by dropping filler while keeping full technical accuracy.
-- **[grill-me](./skills/productivity/grill-me/SKILL.md)** — Get relentlessly interviewed about a plan or design until every branch of the decision tree is resolved.
 - **[write-a-skill](./skills/productivity/write-a-skill/SKILL.md)** — Create new skills with proper structure, progressive disclosure, and bundled resources.
